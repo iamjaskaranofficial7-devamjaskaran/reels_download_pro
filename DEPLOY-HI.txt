@@ -1,0 +1,42 @@
+REELSAVE STUDIO — CLOUDFLARE PAGES UPLOAD
+========================================
+
+ZIP CONTENTS
+- index.html is at the ZIP root (important)
+- styles.css, app.js, core.js and assets/ are included
+- About, Privacy, Terms, Contact and Copyright pages are included
+- No npm install, build command, framework, environment variable or server setup is required
+
+CLOUDFLARE PAGES DIRECT UPLOAD
+1. Open https://dash.cloudflare.com/ and sign in.
+2. Open Workers & Pages.
+3. Choose Create application / Create project, then Pages or the Direct Upload option.
+4. Select Drag and drop / Upload assets.
+5. Give the project a name such as reelsave-studio.
+6. Upload this ZIP file directly, then select Deploy site.
+7. The site should be published at https://YOUR-PROJECT.pages.dev.
+
+IMPORTANT
+- Do NOT enter a Build command. This is a ready-to-upload static website.
+- Do NOT upload the ZIP inside another folder. index.html must remain at the root of the deployed files.
+- If Cloudflare asks for a build output directory, choose the root / current folder if available; for drag-and-drop ZIP upload, simply upload this ZIP.
+- This ZIP does not need a Functions folder or a Node server.
+
+BEFORE PUBLIC LAUNCH
+1. Replace [ADD YOUR SUPPORT EMAIL BEFORE PUBLISHING] in contact.html, privacy.html, terms.html and copyright.html with an email address you monitor.
+2. Check the pages on your actual domain and update the Privacy Policy if you add analytics, ad scripts, cookies, or other providers.
+3. Do not add an AdSense code or ads.txt publisher ID until your own AdSense account supplies those values.
+4. After AdSense approval, insert Google's exact ad code and create /ads.txt using the exact seller line shown in your AdSense account. Never copy another publisher ID.
+5. Submit your website for AdSense review only after replacing placeholders and publishing useful, original information.
+
+WHAT THIS TOOL CAN DO
+- Download a video selected from the visitor's own device (browser-only; no server upload).
+- Attempt a direct video-file URL (MP4/WebM/MOV etc.) when that video host allows browser access through CORS.
+- Save the source as supplied; it does not upscale resolution.
+
+IMPORTANT INSTAGRAM LIMITATION
+A normal Instagram Reel URL is a webpage URL, not a direct MP4 link. Instagram does not offer a public official endpoint to download arbitrary public Reels by URL. This static website will detect an Instagram URL and explain the limitation rather than showing a fake successful download. Use it only with content you own or have permission to save.
+
+TESTING
+- The included core.js utility functions can be checked with Node.js using: node tests/core.test.js
+- No compilation/build step is needed.

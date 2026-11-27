@@ -1,0 +1,15 @@
+REELSave STUDIO — GOOGLE ADSENSE SETUP
+
+This project includes the AdSense publisher script in index.html and an ads.txt file
+at the website root using the publisher ID supplied by the site owner.
+
+Publisher line:
+google.com, pub-4236964572894780, DIRECT, f08c47fec0942fa0
+
+IMPORTANT:
+- This does not mean the AdSense account or site is approved.
+- Complete the site review and Auto ads setup in your own AdSense account.
+- Ads may show only after Google approval and when ads are available.
+- After deployment, verify:
+  https://YOUR-DOMAIN/ads.txt
+- Keep the publisher ID consistent with the one shown in your own AdSense account.
